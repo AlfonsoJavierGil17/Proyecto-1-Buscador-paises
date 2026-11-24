@@ -10,9 +10,6 @@
     --h3:1.8rem;
     --texto:1.3rem;
     --top:3rem;
-    --h2color:rgb(20, 223, 206);
-    --oscuro_header:rgb(59, 57, 57);
-    --oscuro_main:rgb(22, 20, 20);
 }
 
 /* body */
@@ -21,15 +18,17 @@
     width: 100vw;
     height: 100vh;
     font-family: "Montserrat", serif;
+    background-color: rgb(219, 212, 212);
 }
 
 /* header */
 
 .header{
-    height: 20%;
+    height: 10%;
     width: 100%;
     display: flex;
     align-items: center;
+    background-color: rgb(233, 228, 228);
 }
 
 .header__div{
@@ -43,6 +42,7 @@
 
 .imagen--mundo{
    width: 5rem;
+   background-color: black;
 }
 
 .header__nav{
@@ -59,9 +59,17 @@
     height: 100%;
 }
 
-.elemento--lista{
-    list-style: none;
+.paginas{
+    text-decoration: none;
+    color: black;
+
 }
+
+/* main */
+
+
+
+/* index */
 
 .destinos__paises{
     display: flex;
