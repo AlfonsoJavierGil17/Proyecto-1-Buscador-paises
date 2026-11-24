@@ -40,3 +40,11 @@ header{
 .elemento--lista{
     list-style: none;
 }
+
+.destinos__paises{
+    display: flex;
+}
+.imagen--pais{
+    width: 20rem;
+    height: 13rem;
+}
