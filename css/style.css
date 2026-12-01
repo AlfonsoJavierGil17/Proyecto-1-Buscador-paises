@@ -41,6 +41,7 @@
     height: 100vh;
     font-family: "Montserrat", serif;
     background-color: rgb(219, 212, 212);
+    color: var(--color-primario);
 }
 
 /* header */
