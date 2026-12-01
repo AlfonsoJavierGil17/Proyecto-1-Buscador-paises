@@ -10,6 +10,28 @@
     --h3:1.8rem;
     --texto:1.3rem;
     --top:2rem;
+
+    --bg-header-primario: rgb(233, 228, 228);
+    --bg-body-primario: rgb(219, 212, 212);
+    
+    --color-primario: black;
+    --color-secundario: rgb(233, 228, 228);
+
+    --bg-body-secundario: rgb(59, 57, 57);
+    --bg-header-secundario: rgb(22, 20, 20);
+
+}
+
+@media (prefers-color-scheme: dark){
+    :root{
+        color: var(--color-secundario);
+    }
+    .header{
+        background-color: var(--bg-header-secundario);
+    }
+    .body{
+        background-color: var(--bg-body-secundario);
+    }
 }
 
 /* body */
@@ -42,7 +64,7 @@
 
 .imagen--mundo{
    width: 5rem;
-   background-color: black;
+   background-color: var(--color-primario);
 }
 
 .header__nav{
@@ -61,7 +83,7 @@
 
 .paginas{
     text-decoration: none;
-    color: black;
+    color: var(--color-primario);
 
 }
 
@@ -74,13 +96,12 @@
     margin: 0 1rem;
 }
 
-/* index */
-
-.informacion--h2{
+.subtitulo{
     font-size: var(--h2);
     text-align: center;
-    margin-bottom: var(--top);
 }
+
+/* index */
 
 .informacion--texto{
     font-size: var(--texto);
@@ -112,6 +133,50 @@
 .musica--h2{
     margin-bottom: 1rem;
 }
+
+/* catalogo */
+
+.main--catalogo {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin: 2rem 1rem;
+}
+
+.regiones {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.regiones--region{
+    font-size: var(--h3);
+    border-bottom: 0.15rem solid rgb(180, 174, 174);
+    padding-bottom: 0.5rem;
+}
+
+.regiones__paises {
+    display: flex;
+    gap: 2rem;
+}
+
+.pais{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.pais--nombre{
+    font-size: 1.5rem;
+}
+
+
+/* propuesta */
+
+/* comparativa */
+
+
+/* sobre los datos */
 
 /* footer */
 
