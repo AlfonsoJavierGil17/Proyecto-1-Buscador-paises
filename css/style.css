@@ -195,3 +195,17 @@
 .footer{
     margin: 1.5rem 1rem;
 }
+
+@media (max-width: 1200px) {
+    :root {
+        --h1: 3rem;
+        --h2: 2rem;
+        --h3: 1.5rem;
+        --texto: 1.15rem;
+    }
+
+    .lista {
+        font-size: 1rem;
+    }
+}
+    
