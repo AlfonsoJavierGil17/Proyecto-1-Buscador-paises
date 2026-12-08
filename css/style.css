@@ -276,7 +276,8 @@
     }
 
     .pais--imagen {
-        width: 20rem;
+        width: 100%;
+        max-width: 20rem;
         height: 13rem;
     }
 }

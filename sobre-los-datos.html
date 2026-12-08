@@ -28,21 +28,22 @@
 
     <main class="main_datos">
         
-        <section>
+        <section class="datos__principales">
             <h2 class="subtitulo">Origen y Atribución de los Datos <a class="saltar-principal" href="#principal">&#128071</a></h2>
-            <p>Todos los datos geográficos y demográficos mostrados en este sitio web han sido obtenidos directamente de la API pública libre <strong>REST Countries</strong>.</p>
-            <ul>
-                <li><strong>Mantenedor:</strong> Proyecto de código abierto alojado en GitHub.</li>
-                <li><strong>Documentación oficial:</strong> <a href="https://restcountries.com/"></a></li>
-                <li><strong>Peticiones utilizadas:</strong> GET https://restcountries.com/v5</li>
-                <li><strong>Licencia:</strong> Open Data </li>
+            <p class="principal__texto">Todos los datos geográficos y demográficos mostrados en este sitio web han sido obtenidos directamente de la API pública libre <strong>REST Countries</strong>.</p>
+            <ul class="principal__lista">
+                <li class="cosas"><strong>Mantenedor:</strong> Proyecto de código abierto alojado en GitHub.</li>
+                <li class="cosas"><strong>Documentación oficial:</strong> <a href="https://restcountries.com/"></a></li>
+                <li class="cosas"><strong>Peticiones utilizadas:</strong> GET https://restcountries.com/v5</li>
+                <li class="cosas"><strong>Licencia:</strong> Open Data </li>
             </ul>
         </section>
-        <section>
-            <h2>Transformación: De JSON a HTML Semántico</h2>
-            <p>A continuación se muestra un ejemplo real de cómo el objeto recibido en formato JSON se transforma en elementos HTML5 dentro del sitio web:</p>
 
-            <h3 id="principal">Fragmento de origen (JSON):</h3>
+        <section class="datos__secundarios">
+            <h2 class="secundario__h2">Transformación: De JSON a HTML Semántico</h2>
+            <p class="secundario__texto">A continuación se muestra un ejemplo real de cómo el objeto recibido en formato JSON se transforma en elementos HTML5 dentro del sitio web:</p>
+
+            <h3 class="codigo" id="principal">Fragmento de origen (JSON):</h3>
             
             {
             "name": {
@@ -59,10 +60,10 @@
             "population": 125_800_000
             }
 
-            <h3>Resultado marcado en la web (HTML):</h3>
-            <h4>Italia</h4>
-                <p>capital: Roma</p>
-                <p>poblacion de 125 millones de personas</p>
+            <h3 class="secundario__h3">Resultado marcado en la web (HTML):</h3>
+            <h4 class="secundario__h4">Italia</h4>
+                <p class="secundario__texto">capital: Roma</p>
+                <p class="secundario__texto">poblacion de 125 millones de personas</p>
 
         </section>
     </main>
