@@ -25,80 +25,81 @@
             </ul>
         </nav>
     </header>
-  <main>
-        <section>
+  <main class="main-comparativa">
+        <section class="comparativa__intro">
             <h2 class="subtitulo">Comparación Estadística de Países<a class="saltar-principal" href="#principal">&#128071</a></h2>
-            <p>Esta tabla te ayuda a evaluar distintos aspectos clave de los destinos antes de planificar tu ruta de viaje.</p>
+            <p class="comparativa__texto">Esta tabla te ayuda a evaluar distintos aspectos clave de los destinos antes de planificar tu ruta de viaje.</p>
         </section>
-        <section>
-            <table id="principal">
-                <caption>Comparativa geográfica y demográfica de destinos seleccionados</caption>
-                <thead>
-                <tr>
-                    <th scope="col">País</th>
-                    <th scope="col">Región</th>
-                    <th scope="col">Población (hab.)</th>
-                    <th scope="col">Superficie (km²)</th>
-                    <th scope="col">Moneda</th>
-                </tr>
+
+        <section class="comparativa__tabla">
+            <table  class="tabla" id="principal">
+                <caption class="tabla__caption">Comparativa geográfica y demográfica de destinos seleccionados</caption>
+                <thead class="tabla__cabecera">
+                    <tr>
+                        <th class="tabla--celda tabla--encabezado" scope="col">País</th>
+                        <th class="tabla--celda tabla--encabezado" scope="col">Región</th>
+                        <th class="tabla--celda tabla--encabezado" scope="col">Población (hab.)</th>
+                        <th class="tabla--celda tabla--encabezado" scope="col">Superficie (km²)</th>
+                        <th class="tabla--celda tabla--encabezado" scope="col">Moneda</th>
+                    </tr>
                 </thead>
-                <tbody>
-                <tr>
-                    <th scope="row">Japón</th>
-                    <td>Asia</td>
-                    <td>125.800.000</td>
-                    <td>377.930</td>
-                    <td>JPY (¥)</td>
-                </tr>
-                <tr>
-                    <th scope="row">España</th>
-                    <td>Europa</td>
-                    <td>47.350.000</td>
-                    <td>505.990</td>
-                    <td>EUR (€)</td>
-                </tr>
-                <tr>
-                    <th scope="row">Kenia</th>
-                    <td>África</td>
-                    <td>53.770.000</td>
-                    <td>580.367</td>
-                    <td>KES (KSh)</td>
-                </tr>
-                <tr>
-                    <th scope="row">Brasil</th>
-                    <td>América</td>
-                    <td>214.300.000</td>
-                    <td>8.515.767</td>
-                    <td>BRL (R$)</td>
-                </tr>
-                <tr>
-                    <th scope="row">Australia</th>
-                    <td>Oceanía</td>
-                    <td>25.690.000</td>
-                    <td>7.692.024</td>
-                    <td>AUD ($)</td>
-                </tr>
-                <tr>
-                    <th scope="row">Canadá</th>
-                    <td>América</td>
-                    <td>38.250.000</td>
-                    <td>9.984.670</td>
-                    <td>CAD ($)</td>
-                </tr>
-                <tr>
-                    <th scope="row">Egipto</th>
-                    <td>África</td>
-                    <td>109.300.000</td>
-                    <td>1.002.450</td>
-                    <td>EGP (E£)</td>
-                </tr>
-                <tr>
-                    <th scope="row">Tailandia</th>
-                    <td>Asia</td>
-                    <td>69.800.000</td>
-                    <td>513.120</td>
-                    <td>THB (฿)</td>
-                </tr>
+                <tbody class="tabla__cuerpo">
+                    <tr>
+                        <th class="tabla--celda tabla--fila" scope="row">Japón</th>
+                        <td class="tabla--celda">Asia</td>
+                        <td class="tabla--celda">125.800.000</td>
+                        <td class="tabla--celda">377.930</td>
+                        <td class="tabla--celda">JPY (¥)</td>
+                    </tr>
+                    <tr>
+                        <th class="tabla--celda tabla--fila" scope="row">España</th>
+                        <td class="tabla--celda">Europa</td>
+                        <td class="tabla--celda">47.350.000</td>
+                        <td class="tabla--celda">505.990</td>
+                        <td class="tabla--celda">EUR (€)</td>
+                    </tr>
+                    <tr>
+                        <th class="tabla--celda tabla--fila" scope="row">Kenia</th>
+                        <td class="tabla--celda">África</td>
+                        <td class="tabla--celda">53.770.000</td>
+                        <td class="tabla--celda">580.367</td>
+                        <td class="tabla--celda">KES (KSh)</td>
+                    </tr>
+                    <tr>
+                        <th class="tabla--celda tabla--fila" scope="row">Brasil</th>
+                        <td class="tabla--celda">América</td>
+                        <td class="tabla--celda">214.300.000</td>
+                        <td class="tabla--celda">8.515.767</td>
+                        <td class="tabla--celda">BRL (R$)</td>
+                    </tr>
+                    <tr>
+                        <th class="tabla--celda tabla--fila" scope="row">Australia</th>
+                        <td class="tabla--celda">Oceanía</td>
+                        <td class="tabla--celda">25.690.000</td>
+                        <td class="tabla--celda">7.692.024</td>
+                        <td class="tabla--celda">AUD ($)</td>
+                    </tr>
+                    <tr>
+                        <th class="tabla--celda tabla--fila" scope="row">Canadá</th>
+                        <td class="tabla--celda">América</td>
+                        <td class="tabla--celda">38.250.000</td>
+                        <td class="tabla--celda">9.984.670</td>
+                        <td class="tabla--celda">CAD ($)</td>
+                    </tr>
+                    <tr>
+                        <th class="tabla--celda tabla--fila" scope="row">Egipto</th>
+                        <td class="tabla--celda">África</td>
+                        <td class="tabla--celda">109.300.000</td>
+                        <td class="tabla--celda">1.002.450</td>
+                        <td class="tabla--celda">EGP (E£)</td>
+                    </tr>
+                    <tr>
+                        <th class="tabla--celda tabla--fila" scope="row">Tailandia</th>
+                        <td class="tabla--celda">Asia</td>
+                        <td class="tabla--celda">69.800.000</td>
+                        <td class="tabla--celda">513.120</td>
+                        <td class="tabla--celda">THB (฿)</td>
+                    </tr>
                 </tbody>
             </table>
         </section>
