@@ -70,13 +70,14 @@
 .header__nav{
     max-width: 70%;
     max-height: 100%;
+    width: 100%;
 }
 
 .lista{
     list-style: none;
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     height: 100%;
 }
