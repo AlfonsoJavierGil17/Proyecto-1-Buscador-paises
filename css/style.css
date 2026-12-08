@@ -46,7 +46,10 @@
     max-width: 100%;
     display: flex;
     align-items: center;
-    background-color: rgb(233, 228, 228);
+    justify-content: space-between;
+    background-color: var(--bg-header-primario);
+    padding: 0.5rem 1rem;
+    gap: 1rem;
 }
 
 .header__div{
