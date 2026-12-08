@@ -262,4 +262,9 @@
         flex-direction: column;
         gap: 1.25rem;
     }
+
+    .pais--imagen {
+        width: 20rem;
+        height: 13rem;
+    }
 }
