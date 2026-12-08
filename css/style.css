@@ -22,15 +22,11 @@
 
 }
 
-@media (prefers-color-scheme: dark){
-    :root{
-        color: var(--color-secundario);
-    }
-    .header{
-        background-color: var(--bg-header-secundario);
-    }
-    .body{
-        background-color: var(--bg-body-secundario);
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-body-primario: var(--bg-body-secundario);
+        --bg-header-primario: var(--bg-header-secundario);
+        --color-primario: var(--color-secundario);
     }
 }
 
@@ -104,6 +100,13 @@
 .subtitulo{
     font-size: var(--h2);
     text-align: center;
+    position: relative;
+}
+
+.saltar-principal {
+    position: absolute;
+    text-decoration: none;
+    right: 0;
 }
 
 /* index */
