@@ -10,6 +10,8 @@
     --h3:1.8rem;
     --texto:1.3rem;
     --top:2rem;
+    --color-hover: rgb(110, 45, 20);
+    --color-hover-secundario: rgb(245, 165, 115);
 
     --bg-header-primario: rgb(233, 228, 228);
     --bg-body-primario: rgb(219, 212, 212);
@@ -27,7 +29,15 @@
         --bg-body-primario: var(--bg-body-secundario);
         --bg-header-primario: var(--bg-header-secundario);
         --color-primario: var(--color-secundario);
+        --color-hover: var(--color-hover-secundario);
     }
+}
+
+/* hover */
+.paginas:hover,
+.pais--nombre:hover,
+.pais--h3:hover {
+    color: var(--color-hover);
 }
 
 /* body */
