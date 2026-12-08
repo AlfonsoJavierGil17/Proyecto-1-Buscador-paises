@@ -212,3 +212,22 @@
             height: 10rem;
         }
 }
+
+@media (max-width: 768px) {
+    :root {
+        --h1: 2.2rem;
+        --h2: 1.6rem;
+        --h3: 1.25rem;
+        --texto: 1.05rem;
+        --top: 1.25rem;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header__div {
+        max-width: 100%;
+    }
+}
