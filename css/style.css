@@ -317,6 +317,8 @@
         gap: 2rem;
         margin: 1.25rem 0.75rem;
     }
+
+    /* Catalogo */
     .main--catalogo {
         gap: 2rem;
         margin: 1.25rem 0.75rem;
@@ -336,6 +338,15 @@
         width: 100%;
         max-width: 20rem;
         height: 13rem;
+    }
+    /* sobre los datos */
+    .main_datos {
+        margin: 1.25rem 0.75rem;
+        gap: 2rem;
+    }
+
+    .secundario__h4 {
+        font-size: 1.15rem;
     }
 }
 
@@ -361,7 +372,7 @@
         margin: 1rem 0.5rem;
         gap: 1.5rem;
     }
-
+    /* catalogo */
     .main--catalogo {
         margin: 1rem 0.5rem;
         gap: 1.5rem;
@@ -369,5 +380,14 @@
     .footer {
         margin: 1rem 0.5rem;
         font-size: 0.9rem;
+    }
+    /* sobre los datos */
+    .main_datos {
+        margin: 1rem 0.5rem;
+        gap: 1.5rem;
+    }
+
+    .principal__lista {
+        padding-left: 1.1rem;
     }
 }
