@@ -37,8 +37,7 @@
 /* body */
 
 .body{
-    width: 100vw;
-    height: 100vh;
+    
     font-family: "Montserrat", serif;
     background-color: rgb(219, 212, 212);
     color: var(--color-primario);
@@ -47,16 +46,16 @@
 /* header */
 
 .header{
-    height: 10%;
-    width: 100%;
+    max-height: 10%;
+    max-width: 100%;
     display: flex;
     align-items: center;
     background-color: rgb(233, 228, 228);
 }
 
 .header__div{
-    width: 30%;
-    height: 100%;
+    max-width: 30%;
+    max-height: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -69,8 +68,8 @@
 }
 
 .header__nav{
-    width: 70%;
-    height: 100%;
+    max-width: 70%;
+    max-height: 100%;
 }
 
 .lista{
@@ -86,6 +85,12 @@
     text-decoration: none;
     color: var(--color-primario);
 
+}
+
+@media(width <=1200px){
+    .lista{
+        font-size: 1rem;
+    }
 }
 
 /* main */
