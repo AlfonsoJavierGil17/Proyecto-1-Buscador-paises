@@ -200,6 +200,39 @@
 
 /* sobre los datos */
 
+.main_datos {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    margin: 1.5rem 1rem;
+}
+
+.datos__principales,
+.datos__secundarios {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.principal__texto,
+.secundario__texto {
+    font-size: var(--texto);
+    line-height: 1.5;
+}
+
+.principal__lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-left: 1.5rem;
+}
+
+.cosas {
+    font-size: var(--texto);
+}
+
+
+
 /* footer */
 
 .footer{
