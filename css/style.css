@@ -221,6 +221,29 @@
     max-width: 100%;
 }
 
+.tabla {
+    width: 100%;
+    min-width: 34rem;
+    border-collapse: collapse;
+}
+
+.tabla--caption {
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    text-align: left;
+}
+
+.tabla__cabecera {
+    background-color: var(--bg-header-primario);
+}
+
+.tabla--celda {
+    border: 0.08rem solid rgb(150, 145, 145);
+    padding: 0.65rem 0.8rem;
+    text-align: left;
+    font-size: 1rem;
+}
+
 /* sobre los datos */
 
 .main_datos {
@@ -362,6 +385,19 @@
         max-width: 20rem;
         height: 13rem;
     }
+
+    /*comparativa*/
+
+    .main_comparativa {
+        margin: 1.25rem 0.75rem;
+        gap: 1.5rem;
+    }
+
+    .tabla--celda {
+        padding: 0.5rem 0.65rem;
+        font-size: 0.95rem;
+    }
+
     /* sobre los datos */
     .main_datos {
         margin: 1.25rem 0.75rem;
@@ -404,6 +440,16 @@
         margin: 1rem 0.5rem;
         font-size: 0.9rem;
     }
+
+    /* comparativa */
+    .main_comparativa {
+        margin: 1rem 0.5rem;
+    }
+
+    .tabla--caption {
+        font-size: 1rem;
+    }
+
     /* sobre los datos */
     .main_datos {
         margin: 1rem 0.5rem;
