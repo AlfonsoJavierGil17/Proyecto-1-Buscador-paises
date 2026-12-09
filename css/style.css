@@ -255,6 +255,46 @@
     max-width: 100%;
     padding: 0.55rem 0.7rem;
     border: 0.1rem solid rgb(150, 145, 145);
+    border-radius: 0.35rem;
+    background-color: var(--bg-body-primario);
+    color: var(--color-primario);
+    font-size: 1rem;
+}
+
+.campo--control:focus {
+    outline: 0.15rem solid var(--color-hover);
+}
+
+.campo--control:valid {
+    border-color: rgb(22, 101, 52);
+}
+
+.campo--control:invalid {
+    border-color: rgb(153, 27, 27);
+}
+
+.campo--area {
+    min-height: 7rem;
+}
+
+.formulario__acciones {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.acciones--boton {
+    padding: 0.65rem 1.2rem;
+    border: 0.1rem solid var(--color-primario);
+    border-radius: 0.35rem;
+    background-color: var(--bg-header-primario);
+    color: var(--color-primario);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.acciones--boton:hover {
+    color: var(--color-hover);
 }
 
 /* comparativa */
