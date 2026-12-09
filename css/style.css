@@ -109,6 +109,7 @@
     font-size: var(--h2);
     text-align: center;
     position: relative;
+    margin: var(--top) 0;
 }
 
 .saltar-principal {
@@ -289,7 +290,6 @@
     background-color: var(--bg-header-primario);
     color: var(--color-primario);
     font-size: 1rem;
-    font-weight: 600;
     cursor: pointer;
 }
 
@@ -404,6 +404,91 @@
     margin-top: 0.25rem;
 }
 
+/* fichas */
+
+.main_ficha {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 1.5rem 1rem;
+}
+
+.ficha__portada {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.ficha--titulo {
+    font-size: var(--h2);
+}
+
+.ficha__figura {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 100%;
+}
+
+.ficha--imagen {
+    width: 22rem;
+    max-width: 100%;
+    height: auto;
+}
+
+.ficha--pie {
+    font-size: 0.95rem;
+}
+
+.ficha__contenido {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.ficha__bloque {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    border: 0.1rem solid rgb(150, 145, 145);
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+.ficha--subtitulo {
+    font-size: var(--h3);
+}
+
+.ficha__lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.lista--termino {
+    margin-top: 0.4rem;
+}
+
+.lista--definicion {
+    font-size: var(--texto);
+}
+
+.ficha__items {
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.ficha__volver {
+    font-size: var(--texto);
+}
 
 /* footer */
 
