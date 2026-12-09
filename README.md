@@ -1,4 +1,7 @@
 # Proyecto-1-Buscador-paises
+
+Alfonso Javier Gil Vázquez
+
 proyecto sobre crear una pagina a traves de la informacion de una api
 
 ## Ficha descriptiva de la API
@@ -29,12 +32,17 @@ Consiste en escribir un texto breve respondiendo a estas preguntas sobre la API 
 
 ## Paginas
 
+### Index
 Index es la pagina de inicio de la web donde te cuenta un poco sobree que va la web y te muestra los sitios destacados el paln seria en como ir cambiando esos sitios destacados cada semana o algo asi. Y dude sobre si en pj, en capital poner con strong o no pq despues se va a poder modelar con html pero al final lo deje.
 
-El catalogo es una pagina dedicada a poner contenido de ciertos paises pero un poco y separado por regiones.
+### Catalogo
+El catalogo es una pagina dedicada a poner contenido de ciertos paises de cada region.
 
-comparativa es sobre coger ciertos paises y compararlos con una tabla hat lo unico que dude un poco fue sobre el diseño de la tabla.
+### Comparativa
+comparativa es sobre coger ciertos paises y compararlos con una tabla, hay lo unico que dude un poco fue sobre el diseño de la tabla.
 
-propuesta es sobre hacer un formulario de donde el usuario quiere viajar y te pide diferentes campos como datos personales, la planificacion, datos del destinos y que ponga una url/foto del destino y que escriba un texto sobre el destino.
+### Propuesta
+propuesta es sobre hacer un formulario de donde el usuario quiera viajar para añadirlo al catalogo y te pide diferentes campos como datos personales, la planificacion, datos del destinos y que ponga una url/foto del destino y que escriba un texto sobre el destino.
 
-sobre los datos es basicamente informar de que api he savado los datos y como los he utilizado.
+### Sobre los datos
+sobre los datos es basicamente informar de que api he sacado los datos y como los he utilizado.
