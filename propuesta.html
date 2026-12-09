@@ -26,25 +26,26 @@
         </nav>
     </header>
 
-    <main>
-        
-        <h2 class="subtitulo">Planifica un nuevo destino de viaje <a class="saltar-principal" href="#principal">&#128071</a></h2>
-        <p>Rellena los datos del país o ciudad que deseas añadir a tus próximos itinerarios de viaje.</p>
+   <main class="main_propuesta">
+        <section class="propuesta__intro">
+            <h2 class="subtitulo">Planifica un nuevo destino de viaje <a class="saltar-principal" href="#principal">&#128071;</a></h2>
+            <p class="propuesta__texto">Rellena los datos del país o ciudad que deseas añadir a tus próximos itinerarios de viaje.</p>
+        </section>
 
-        <form action="#" method="post" id="principal">
+        <form class="formulario" action="#" method="post" id="principal">
 
-            <fieldset>
-                <legend>Datos Básicos del Destino</legend>
+            <fieldset class="formulario__grupo">
+                <legend class="grupo--titulo">Datos Básicos del Destino</legend>
 
-                <p>
-                    <label for="nombre-pais">Nombre del País (obligatorio):</label>
-                    <input type="text" id="nombre-pais" name="nombre_pais">
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="nombre-pais">Nombre del País (obligatorio):</label>
+                    <input class="campo--control" type="text" id="nombre-pais" name="nombre_pais" required>
                 </p>
 
-                <p>
-                    <label for="region">Región / Continente (obligatorio):</label>
-                    <select id="region" name="region" required>
-                        <option selected disabled>-- Selecciona una opción --</option>
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="region">Región / Continente (obligatorio):</label>
+                    <select class="campo--control" id="region" name="region" required>
+                        <option value="" selected disabled>-- Selecciona una opción --</option>
                         <option value="africa">África</option>
                         <option value="america">América</option>
                         <option value="asia">Asia</option>
@@ -53,72 +54,70 @@
                     </select>
                 </p>
 
-                <p>
-                    <label for="ciudad">Ciudad a visitar:</label>
-                    <input type="text" id="ciudad" name="ciudad">
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="ciudad">Ciudad a visitar:</label>
+                    <input class="campo--control" type="text" id="ciudad" name="ciudad">
                 </p>
             </fieldset>
 
-            <fieldset>
-                <legend>Planificación del Viaje</legend>
+            <fieldset class="formulario__grupo">
+                <legend class="grupo--titulo">Planificación del Viaje</legend>
 
-                <p>
-                    <label for="fecha-viaje">Fecha estimada de salida:</label>
-                    <input type="date" id="fecha-viaje" name="fecha_viaje">
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="fecha-viaje">Fecha estimada de salida:</label>
+                    <input class="campo--control" type="date" id="fecha-viaje" name="fecha_viaje">
                 </p>
 
-                <p>
-                    <label for="duracion">Duración prevista (en días):</label>
-                    <input type="number" id="duracion" name="duracion">
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="duracion">Duración prevista (en días):</label>
+                    <input class="campo--control" type="number" id="duracion" name="duracion" min="1">
                 </p>
 
-                <p>
-                    <label for="presupuesto">Presupuesto maximo estimado en € (obligatorio):</label>
-                    <input type="number" id="presupuesto" name="presupuesto">
-                </p>
-            </fieldset>
-
-            <fieldset>
-                <legend>Detalles Adicionales y Recursos</legend>
-
-                <p>
-                    <label for="url-imagen">Enlace (URL) a la imagen de la bandera o foto:</label>
-                    <input type="url" id="url-imagen" name="url_imagen" placeholder="https://ejemplo.com/imagen.jpg">
-                </p>
-
-                <p>
-                    <label for="notas">Notas o lugares imprescindibles a visitar:</label>
-                    <textarea id="notas" name="notas" rows="5" cols="40" placeholder="Escribe aquí los monumentos o itinerarios deseados..."></textarea>
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="presupuesto">Presupuesto máximo estimado en € (obligatorio):</label>
+                    <input class="campo--control" type="number" id="presupuesto" name="presupuesto" min="1" required>
                 </p>
             </fieldset>
 
-            <fieldset>
-                <legend>Datos Personales</legend>
+            <fieldset class="formulario__grupo">
+                <legend class="grupo--titulo">Detalles Adicionales y Recursos</legend>
 
-                <p>
-                    <label for="nombre-usuario">Nombre: </label>
-                    <input type="text">
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="url-imagen">Enlace (URL) a la imagen de la bandera o foto:</label>
+                    <input class="campo--control" type="url" id="url-imagen" name="url_imagen" placeholder="https://ejemplo.com/imagen.jpg">
                 </p>
-                
-                <p>
-                    <label for="telefono-usuario">Teléfono: </label>
-                    <input type="tel" placeholder="+34 699 99 99 99">
+
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="notas">Notas o lugares imprescindibles a visitar:</label>
+                    <textarea class="campo--control campo--area" id="notas" name="notas" rows="5" cols="40" placeholder="Escribe aquí los monumentos o itinerarios deseados..."></textarea>
                 </p>
-                
-                <p>
-                    <label for="email-usuario">Correo electronico:</label>
-                    <input type="email" placeholder="ejemplo@ejemplo.com">
-                </p>
-                
             </fieldset>
 
-            <p>
-                <button type="submit">Guardar Destino de Viaje</button>
-                <button type="reset">Borrar Formulario</button>
-            </p>
+            <fieldset class="formulario__grupo">
+                <legend class="grupo--titulo">Datos Personales</legend>
+
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="nombre-usuario">Nombre:</label>
+                    <input class="campo--control" type="text" id="nombre-usuario" name="nombre_usuario">
+                </p>
+
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="telefono-usuario">Teléfono:</label>
+                    <input class="campo--control" type="tel" id="telefono-usuario" name="telefono_usuario" placeholder="+34 699 99 99 99">
+                </p>
+
+                <p class="grupo--campo">
+                    <label class="campo--etiqueta" for="email-usuario">Correo electrónico:</label>
+                    <input class="campo--control" type="email" id="email-usuario" name="email_usuario" placeholder="ejemplo@ejemplo.com">
+                </p>
+            </fieldset>
+
+            <div class="formulario__acciones">
+                <button class="acciones--boton acciones--enviar" type="submit">Guardar Destino de Viaje</button>
+                <button class="acciones--boton acciones--borrar" type="reset">Borrar Formulario</button>
+            </div>
 
         </form>
-
     </main>
 
     <footer class="footer">
