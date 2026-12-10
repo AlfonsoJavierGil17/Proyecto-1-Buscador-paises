@@ -46,3 +46,30 @@ propuesta es sobre hacer un formulario de donde el usuario quiera viajar para a�
 
 ### Sobre los datos
 sobre los datos es basicamente informar de que api he sacado los datos y como los he utilizado.
+
+## CSS
+
+### Paleta de colores y tipografias
+
+colores del background (fondo), del header: rgb(233, 228, 228), 
+del body(main y footer): rgb(219, 212, 212).
+
+Y en el modo oscuro el background color; header: rgb(22, 20, 20), y del body (main y footer): rgb(59, 57, 57).
+
+colores de las letras: black y para el modo oscuro: rgb(233, 228, 228).
+
+colores del hover: rgb(110, 45, 20) y en oscuro: rgb(245, 165, 115).
+
+Tipografia: "Montserrat", serif
+
+### Diseño para el responsive
+
+El primero es a 1200px que baja el tamaño de las letras y el tamaño de la bola del mundo
+
+El segundo a 890px que baja aun mas el tamaño de las letras y hace que pone el header en column y centrado para que se quede el titulo y abajo el nav. Y pone los espacios, los margin y las fotos mas pequeñas.
+
+y el ultimo a 480px
+
+### Validacion
+
+css: https://jigsaw.w3.org/css-validator/validator$link
