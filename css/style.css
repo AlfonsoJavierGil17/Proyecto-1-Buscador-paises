@@ -108,14 +108,13 @@
 .subtitulo{
     font-size: var(--h2);
     text-align: center;
-    position: relative;
     margin: var(--top) 0;
 }
 
 .saltar-principal {
-    position: absolute;
     text-decoration: none;
-    right: 0;
+    font-size: var(--h3);
+    position: absolute;
 }
 
 /* index */
@@ -321,6 +320,7 @@
 
 .comparativa__tabla {
     max-width: 100%;
+    overflow-x: auto;
 }
 
 .tabla {
@@ -329,7 +329,7 @@
     border-collapse: collapse;
 }
 
-.tabla--caption {
+.tabla__caption {
     font-size: 1.1rem;
     margin-bottom: 0.75rem;
     text-align: left;
@@ -596,7 +596,7 @@
     }
 }
 
-@media (max-width: 500px) {
+@media (max-width: 360px) {
     :root {
         --h1: 1.75rem;
         --h2: 1.35rem;
