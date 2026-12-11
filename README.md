@@ -79,3 +79,7 @@ El cambio fue la estructura de el header ya que es el mismo para todos los html
 ### foto de la web:
 ![modo claro](./assets/img/blanco.png)
 ![modo oscuro](./assets/img/oscuro.png)
+
+Esta con html5 que mejora al html 4.01/XHTML 1.0 ya que no solo usa contenedores genericos (div) acompañado de atributos clases si no que tiene una semantica definida que ayuda a la web a saber mejor que es cada cosa.
+
+En mi web utilizo html 5 para crear la web, CSS 3 para el stylo y json para la api
