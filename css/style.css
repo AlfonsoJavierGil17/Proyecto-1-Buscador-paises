@@ -115,6 +115,7 @@
     text-decoration: none;
     font-size: var(--h3);
     position: absolute;
+    right: 0;
 }
 
 /* index */
