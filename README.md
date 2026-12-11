@@ -68,8 +68,14 @@ El primero es a 1200px que baja el tamaño de las letras y el tamaño de la bola
 
 El segundo a 890px que baja aun mas el tamaño de las letras y hace que pone el header en column y centrado para que se quede el titulo y abajo el nav. Y pone los espacios, los margin y las fotos mas pequeñas.
 
-y el ultimo a 480px
+y el ultimo a 480px que lo que hace es reducir el tamaño de las palabras tambien y de alguna imagen
 
 ### Validacion
 
 css: https://jigsaw.w3.org/css-validator/validator$link
+
+El cambio fue la estructura de el header ya que es el mismo para todos los html 
+
+### foto de la web:
+![modo claro](./assets/img/blanco.png)
+![modo oscuro](./assets/img/oscuro.png)
